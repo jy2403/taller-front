@@ -1,0 +1,8 @@
+1. isPremium deberia ser un booleano y no un string dado que se es prmium o no, en el codigo
+es llamado sobre un condicional
+
+
+
+2.
+3.
+4.
