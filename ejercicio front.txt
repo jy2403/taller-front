@@ -3,6 +3,7 @@ es llamado sobre un condicional
 
 
 
-2.
+2. en el use effect llamamos a una funcion de consulta de productos pero usamos un metodo POST cuando deberia 
+ser un GET, en el caso del null no va a afectar en el mapeo de productos
 3.
 4.
