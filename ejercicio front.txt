@@ -8,7 +8,7 @@ ser un GET, en el caso del null no va a afectar en el mapeo de productos
 
 
 3. en el use effect la data del producto es la respuesta en json si ocurre un error es posible que el error en formato json se 
-guarde en la data,
+guarde en la data, falta el use state
 
 
 4.
