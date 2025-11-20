@@ -11,4 +11,11 @@ ser un GET, en el caso del null no va a afectar en el mapeo de productos
 guarde en la data, falta el use state
 
 
-4.
+4.- 
+1. el use client sirve para renderizar el componente del lado del cliente
+2. el layout.tsx se usa para renderizar el componente llamado en el layout.tsx
+3. es una carpeta la cual tiene nombre en corchetes de modo que la carpeta toma el nombre del objeto 
+4. la libreria zod sirve para validar los datos del formulario, y la de handle submit 
+5. el zod resolver sirve para validar el schema con zod junto con la interface
+6. la forma que mas usamos fue crear un middleware que determinaba que hacer con ciertas rutas con comandos de Next.response o Next.redirect
+7. el HOC es un componente que se encarga de renderizar un componente y que recibe un componente como prop
